@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Quelle est la capitale de la France ?",
+    "options": ["Paris", "Rome", "Madrid", "Berlin"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Combien font 9 x 8 ?",
+    "options": ["72", "81", "64", "69"],
+    "answer": "72"
+  },
+  {
+    "question": "Qui a peint la Joconde ?",
+    "options": ["Michel-Ange", "Raphaël", "Léonard de Vinci", "Van Gogh"],
+    "answer": "Léonard de Vinci"
+  },
+  {
+    "question": "Quel est le plus grand océan du monde ?",
+    "options": ["Atlantique", "Pacifique", "Indien", "Arctique"],
+    "answer": "Pacifique"
+  },
+  {
+    "question": "Quelle est la langue officielle du Brésil ?",
+    "options": ["Espagnol", "Portugais", "Français", "Italien"],
+    "answer": "Portugais"
+  },
+  {
+    "question": "Quelle planète est la plus proche du Soleil ?",
+    "options": ["Venus", "Mercure", "Terre", "Mars"],
+    "answer": "Mercure"
+  },
+  {
+    "question": "Qui a écrit 'Les Misérables' ?",
+    "options": ["Victor Hugo", "Émile Zola", "Balzac", "Molière"],
+    "answer": "Victor Hugo"
+  },
+  {
+    "question": "Combien de côtés a un hexagone ?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "6"
+  },
+  {
+    "question": "Quelle est la capitale du Japon ?",
+    "options": ["Tokyo", "Osaka", "Kyoto", "Nagoya"],
+    "answer": "Tokyo"
+  },
+  {
+    "question": "Quel est l'élément chimique dont le symbole est O ?",
+    "options": ["Or", "Oxygène", "Osmium", "Oxonium"],
+    "answer": "Oxygène"
+  },
+  {
+    "question": "Quel est le plus grand désert du monde ?",
+    "options": ["Sahara", "Gobi", "Kalahari", "Antarctique"],
+    "answer": "Antarctique"
+  },
+  {
+    "question": "En quelle année l’homme a-t-il marché sur la Lune ?",
+    "options": ["1965", "1969", "1972", "1975"],
+    "answer": "1969"
+  },
+  {
+    "question": "Combien font 144 ÷ 12 ?",
+    "options": ["10", "11", "12", "13"],
+    "answer": "12"
+  },
+  {
+    "question": "Quelle est la monnaie officielle du Japon ?",
+    "options": ["Yuan", "Yen", "Won", "Ringgit"],
+    "answer": "Yen"
+  },
+  {
+    "question": "Qui a inventé la relativité ?",
+    "options": ["Isaac Newton", "Galilée", "Albert Einstein", "Marie Curie"],
+    "answer": "Albert Einstein"
+  },
+  {
+    "question": "Quel est le plus long fleuve du monde ?",
+    "options": ["Nil", "Amazone", "Yangtsé", "Mississippi"],
+    "answer": "Amazone"
+  },
+  {
+    "question": "Quel est le langage de programmation utilisé pour développer Django ?",
+    "options": ["Java", "C++", "Python", "PHP"],
+    "answer": "Python"
+  },
+  {
+    "question": "Quelle est la capitale du Canada ?",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montréal"],
+    "answer": "Ottawa"
+  },
+  {
+    "question": "Quelle est la vitesse de la lumière (en km/s) ?",
+    "options": ["150 000", "300 000", "450 000", "600 000"],
+    "answer": "300 000"
+  },
+  {
+    "question": "Quel pays a remporté la Coupe du Monde de football en 2018 ?",
+    "options": ["Brésil", "Allemagne", "France", "Argentine"],
+    "answer": "France"
+  }
+]
